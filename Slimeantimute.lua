@@ -180,3 +180,5 @@ UserInputService.InputEnded:Connect(function(input)
         dragging = false
     end
 end)
+
+--thank for using :D
