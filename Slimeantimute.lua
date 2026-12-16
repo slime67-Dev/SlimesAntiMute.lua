@@ -1,4 +1,5 @@
 
+-- Anti mute by slime I'm watching you 🤫 slime script very tuff join my server nowww uwu :33 HEHEHEH https://discord.gg/XUpbrcmagw
 -- SERVICES
 local Players = game:GetService("Players")
 local TextChatService = game:GetService("TextChatService")
