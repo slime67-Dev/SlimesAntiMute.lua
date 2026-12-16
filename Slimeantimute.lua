@@ -10,7 +10,7 @@ local playerGui = player:WaitForChild("PlayerGui")
 
 -- SETTINGS
 local currentMode = "cuck"
-local discordInvite = "https://discord.gg/Nts4v6PPT"
+local discordInvite = "https://discord.gg/XUpbrcmagw"
 
 -- GUI
 local gui = Instance.new("ScreenGui")
